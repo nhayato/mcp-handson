@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mcp-handson": {
+      "type": "stdio",
+      "command": "pnpm",
+      "args": [
+        "start"
+      ],
+      "env": {}
+    }
+  }
+}
